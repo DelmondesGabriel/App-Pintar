@@ -1,0 +1,146 @@
+{
+  "versao": "2026-12-21T13:17:54.437Z",
+  "categorias": [
+    {
+      "id": "fadas",
+      "nome": "Fadas",
+      "emoji": "🧚",
+      "cor": "#b57cf2",
+      "ordem": 1,
+      "desenhos": [
+        {
+          "arquivo": "desenhos/fadas/cogumelo.svg",
+          "nome": "Cogumelo",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/fadas/fada.svg",
+          "nome": "Fada",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/fadas/varinha.svg",
+          "nome": "Varinha",
+          "l": 800,
+          "a": 600
+        }
+      ]
+    },
+    {
+      "id": "animais",
+      "nome": "Animais",
+      "emoji": "🐶",
+      "cor": "#ff9f43",
+      "ordem": 2,
+      "desenhos": [
+        {
+          "arquivo": "desenhos/animais/cachorro.svg",
+          "nome": "Cachorro",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/gatinho.svg",
+          "nome": "Gatinho",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/peixe.svg",
+          "nome": "Peixe",
+          "l": 800,
+          "a": 600
+        }
+      ]
+    },
+    {
+      "id": "bichinhos",
+      "nome": "Bichinhos",
+      "emoji": "🐞",
+      "cor": "#3fbf5f",
+      "ordem": 3,
+      "desenhos": [
+        {
+          "arquivo": "desenhos/bichinhos/abelha.svg",
+          "nome": "Abelha",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/bichinhos/borboleta.svg",
+          "nome": "Borboleta",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/bichinhos/caracol.svg",
+          "nome": "Caracol",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/bichinhos/joaninha.svg",
+          "nome": "Joaninha",
+          "l": 800,
+          "a": 600
+        }
+      ]
+    },
+    {
+      "id": "princesas",
+      "nome": "Princesas",
+      "emoji": "👑",
+      "cor": "#ff6b9d",
+      "ordem": 4,
+      "desenhos": [
+        {
+          "arquivo": "desenhos/princesas/castelo.svg",
+          "nome": "Castelo",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/coroa.svg",
+          "nome": "Coroa",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/princesa.svg",
+          "nome": "Princesa",
+          "l": 800,
+          "a": 600
+        }
+      ]
+    },
+    {
+      "id": "paisagens",
+      "nome": "Paisagens",
+      "emoji": "🏡",
+      "cor": "#3fa9f5",
+      "ordem": 5,
+      "desenhos": [
+        {
+          "arquivo": "desenhos/paisagens/casinha.svg",
+          "nome": "Casinha",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/paisagens/jardim.svg",
+          "nome": "Jardim",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/paisagens/montanhas.svg",
+          "nome": "Montanhas",
+          "l": 800,
+          "a": 600
+        }
+      ]
+    }
+  ]
+}
