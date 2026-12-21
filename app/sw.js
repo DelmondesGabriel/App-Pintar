@@ -1,6 +1,6 @@
 // Service worker: guarda o app e os desenhos para funcionar sem internet.
 // Estratégia: tenta a rede (para receber desenhos novos); se demorar ou estiver offline, usa a cópia guardada.
-const CACHE = 'pintar-v1';
+const CACHE = 'pintar-v2';
 const APP = [
   './', 'index.html', 'css/app.css', 'js/app.js', 'js/pintura.js', 'js/banco.js',
   'manifest.webmanifest', 'icones/icone-180.png', 'icones/icone-192.png', 'icones/icone-512.png',

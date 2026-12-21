@@ -76,14 +76,17 @@ svg { display: block; }
   flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch;
   display: grid; gap: 26px; padding: 14px 30px 40px; align-content: start;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-auto-rows: max-content;
 }
 .cartao {
-  background: #fff; border-radius: 30px; aspect-ratio: 4 / 3; padding: 14px;
+  position: relative; width: 100%;
+  background: #fff; border-radius: 30px; padding: 0;
   box-shadow: 0 7px 0 rgba(0, 0, 0, .1), inset 0 0 0 5px var(--cor, #ffd84d);
-  display: grid; place-items: center; overflow: hidden;
+  display: block; overflow: hidden;
   transition: transform .08s;
 }
-.cartao img { width: 100%; height: 100%; object-fit: contain; }
+.cartao::before { content: ""; display: block; padding-top: 75%; }
+.cartao img { position: absolute; inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); object-fit: contain; }
 .cartao:active { transform: translateY(4px) scale(.98); }
 .cartao.segurando { transform: scale(.94); box-shadow: 0 0 0 6px #ef5350; transition: transform .9s; }
 

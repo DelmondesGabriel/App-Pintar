@@ -1,5 +1,5 @@
 {
-  "versao": "2026-12-21T13:17:54.437Z",
+  "versao": "2026-12-21T13:43:18.397Z",
   "categorias": [
     {
       "id": "fadas",
@@ -11,6 +11,12 @@
         {
           "arquivo": "desenhos/fadas/cogumelo.svg",
           "nome": "Cogumelo",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/fadas/fada-2.svg",
+          "nome": "Fada 2",
           "l": 800,
           "a": 600
         },
@@ -36,8 +42,38 @@
       "ordem": 2,
       "desenhos": [
         {
+          "arquivo": "desenhos/animais/baleia.svg",
+          "nome": "Baleia",
+          "l": 800,
+          "a": 600
+        },
+        {
           "arquivo": "desenhos/animais/cachorro.svg",
           "nome": "Cachorro",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/coala.svg",
+          "nome": "Coala",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/coelho.svg",
+          "nome": "Coelho",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/coruja.svg",
+          "nome": "Coruja",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/elefante.svg",
+          "nome": "Elefante",
           "l": 800,
           "a": 600
         },
@@ -48,8 +84,68 @@
           "a": 600
         },
         {
+          "arquivo": "desenhos/animais/golfinho.svg",
+          "nome": "Golfinho",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/hipopotamo.svg",
+          "nome": "Hipopotamo",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/leao.svg",
+          "nome": "Leao",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/panda.svg",
+          "nome": "Panda",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/patinho.svg",
+          "nome": "Patinho",
+          "l": 800,
+          "a": 600
+        },
+        {
           "arquivo": "desenhos/animais/peixe.svg",
           "nome": "Peixe",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/pinguim.svg",
+          "nome": "Pinguim",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/porquinho.svg",
+          "nome": "Porquinho",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/sapo.svg",
+          "nome": "Sapo",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/tartaruga.svg",
+          "nome": "Tartaruga",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/animais/tigre.svg",
+          "nome": "Tigre",
           "l": 800,
           "a": 600
         }
@@ -96,6 +192,24 @@
       "ordem": 4,
       "desenhos": [
         {
+          "arquivo": "desenhos/princesas/anel.svg",
+          "nome": "Anel",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/carrossel.svg",
+          "nome": "Carrossel",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/castelo-2.svg",
+          "nome": "Castelo 2",
+          "l": 800,
+          "a": 600
+        },
+        {
           "arquivo": "desenhos/princesas/castelo.svg",
           "nome": "Castelo",
           "l": 800,
@@ -108,8 +222,62 @@
           "a": 600
         },
         {
+          "arquivo": "desenhos/princesas/diamante.svg",
+          "nome": "Diamante",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/espelho.svg",
+          "nome": "Espelho",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/laco.svg",
+          "nome": "Laco",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/princesa-2.svg",
+          "nome": "Princesa 2",
+          "l": 800,
+          "a": 600
+        },
+        {
           "arquivo": "desenhos/princesas/princesa.svg",
           "nome": "Princesa",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/rainha.svg",
+          "nome": "Rainha",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/sapatinho.svg",
+          "nome": "Sapatinho",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/sereia.svg",
+          "nome": "Sereia",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/unicornio.svg",
+          "nome": "Unicornio",
+          "l": 800,
+          "a": 600
+        },
+        {
+          "arquivo": "desenhos/princesas/vestido.svg",
+          "nome": "Vestido",
           "l": 800,
           "a": 600
         }
